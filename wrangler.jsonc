@@ -1,8 +1,8 @@
 {
-  "$schema": "node_modules/wrangler/config-schema.json",
+  "$schema": "https://esm.sh/wrangler/config-schema.json?raw",
 
   "name": "dependents-dev",
-  "compatibility_date": "2026-07-22",
+  "compatibility_date": "2026-12-10",
 
   "assets": {
     "directory": "./dist",
